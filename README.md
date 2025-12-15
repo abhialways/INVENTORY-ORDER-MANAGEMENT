@@ -1,6 +1,8 @@
 # Inventory-Order-Management-System
 Asp.Net Core Mvc implementation of inventory order management system. warehouse, product, vendor, customer, purchase order, sales order, shipment, goods receive and more.
 
+## Live Demo
+[https://order-master--abhiprofessiona.replit.app/login](https://order-master--abhiprofessiona.replit.app/login)
 
 # Features
 
